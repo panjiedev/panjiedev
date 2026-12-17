@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "username": "panjiedev",
-  "generated_at": "2026-12-16T23:11:15Z",
+  "generated_at": "2026-12-17T20:42:26Z",
   "data_scope": "Public GitHub data only",
   "contributions": [
     {
       "repository": "Tencent/WeKnora",
       "merged_prs": 2,
-      "stars": 39574,
+      "stars": 39638,
       "pull_requests": [
         {
           "number": 4505,
@@ -76,8 +76,8 @@
       "role": "Contributor",
       "description": "Contributing keyword search compatibility and reliable DingTalk data source synchronization.",
       "language": "Go",
-      "stars": 39574,
-      "pushed_at": "2026-12-16T12:22:47Z",
+      "stars": 39638,
+      "pushed_at": "2026-12-17T07:45:15Z",
       "merged_prs": 2
     }
   ]
