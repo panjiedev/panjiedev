@@ -8,8 +8,8 @@ Applied AI · RAG & Knowledge Systems · Python · Java · TypeScript
 ## Open Source Contributions
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/contributions-29ad833997c9186d-dark.svg">
-  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/contributions-29ad833997c9186d-light.svg" alt="Merged PRs and project stars in external public repositories" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/contributions-442a3c213ccc64d0-dark.svg">
+  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/contributions-442a3c213ccc64d0-light.svg" alt="Merged PRs and project stars in external public repositories" width="100%">
 </picture>
 
 <details>
@@ -17,7 +17,7 @@ Applied AI · RAG & Knowledge Systems · Python · Java · TypeScript
 
 | Project | Merged PRs | Project Stars |
 | --- | --- | ---: |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | [#4505](https://github.com/Tencent/WeKnora/pull/4505), [#4502](https://github.com/Tencent/WeKnora/pull/4502) | 39,791 |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | [#4505](https://github.com/Tencent/WeKnora/pull/4505), [#4502](https://github.com/Tencent/WeKnora/pull/4502) | 39,843 |
 
 Merged PRs in external public repositories; my own repositories are excluded. Stars belong to each project.
 
@@ -26,14 +26,14 @@ Merged PRs in external public repositories; my own repositories are excluded. St
 ## Language Breakdown
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/languages-f4a2faca18993829-dark.svg">
-  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/languages-f4a2faca18993829-light.svg" alt="Public code language breakdown by GitHub Languages API byte counts" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/languages-86807ab573bbd784-dark.svg">
+  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/languages-86807ab573bbd784-light.svg" alt="Public code language breakdown by GitHub Languages API byte counts" width="100%">
 </picture>
 
 <details>
 <summary>How these numbers are calculated</summary>
 
-Repositories included: [`panjiedev/job-intel-agent`](https://github.com/panjiedev/job-intel-agent), [`panjiedev/learning`](https://github.com/panjiedev/learning)
+Repositories included: [`panjiedev/job-intel-agent`](https://github.com/panjiedev/job-intel-agent), [`panjiedev/learning`](https://github.com/panjiedev/learning), [`panjiedev/math-island`](https://github.com/panjiedev/math-island)
 
 Based on public code bytes reported by the GitHub Languages API. Excludes forks, archived or empty repositories, this profile and `skills-*` tutorials. This reflects code distribution, not proficiency.
 
@@ -50,10 +50,10 @@ Based on public code bytes reported by the GitHub Languages API. Excludes forks,
 </a>
 <a href="https://github.com/Tencent/WeKnora">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/project-2-858cc3c2e3f3ee96-dark.svg">
-  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/project-2-858cc3c2e3f3ee96-light.svg" alt="Tencent/WeKnora · Contributor · Stars 39791" width="400">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/project-2-0c38acfcdb580531-dark.svg">
+  <img src="https://raw.githubusercontent.com/panjiedev/panjiedev/main/assets/project-2-0c38acfcdb580531-light.svg" alt="Tencent/WeKnora · Contributor · Stars 39843" width="400">
 </picture>
 </a>
 </div>
 
-<sub>Public GitHub data only · Updated 2026-12-22 07:12 UTC+8 · Refreshes daily at 00:30 Beijing time · [How this works](MAINTAINING.md)</sub>
+<sub>Public GitHub data only · Updated 2026-12-23 05:38 UTC+8 · Refreshes daily at 00:30 Beijing time · [How this works](MAINTAINING.md)</sub>

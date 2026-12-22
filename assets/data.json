@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "username": "panjiedev",
-  "generated_at": "2026-12-21T23:12:11Z",
+  "generated_at": "2026-12-22T21:38:02Z",
   "data_scope": "Public GitHub data only",
   "contributions": [
     {
       "repository": "Tencent/WeKnora",
       "merged_prs": 2,
-      "stars": 39791,
+      "stars": 39843,
       "pull_requests": [
         {
           "number": 4505,
@@ -21,43 +21,51 @@
     }
   ],
   "languages": {
-    "total_bytes": 62939,
+    "total_bytes": 495466,
     "included_repositories": [
       "panjiedev/job-intel-agent",
-      "panjiedev/learning"
+      "panjiedev/learning",
+      "panjiedev/math-island"
     ],
     "bytes": {
-      "CSS": 488,
+      "CSS": 24036,
+      "HTML": 631,
       "Java": 27319,
-      "JavaScript": 559,
+      "JavaScript": 65517,
       "Python": 16698,
-      "TypeScript": 17875
+      "TypeScript": 111180,
+      "Vue": 250085
     },
     "shares": [
       {
-        "name": "Java",
-        "bytes": 27319,
-        "percent": 43.4
+        "name": "Vue",
+        "bytes": 250085,
+        "percent": 50.5
       },
       {
         "name": "TypeScript",
-        "bytes": 17875,
-        "percent": 28.4
-      },
-      {
-        "name": "Python",
-        "bytes": 16698,
-        "percent": 26.5
+        "bytes": 111180,
+        "percent": 22.4
       },
       {
         "name": "JavaScript",
-        "bytes": 559,
-        "percent": 0.9
+        "bytes": 65517,
+        "percent": 13.2
+      },
+      {
+        "name": "Java",
+        "bytes": 27319,
+        "percent": 5.5
       },
       {
         "name": "CSS",
-        "bytes": 488,
-        "percent": 0.8
+        "bytes": 24036,
+        "percent": 4.9
+      },
+      {
+        "name": "Other",
+        "bytes": 17329,
+        "percent": 3.5
       }
     ]
   },
@@ -76,8 +84,8 @@
       "role": "Contributor",
       "description": "Contributing keyword search compatibility and reliable DingTalk data source synchronization.",
       "language": "Go",
-      "stars": 39791,
-      "pushed_at": "2026-12-21T19:38:43Z",
+      "stars": 39843,
+      "pushed_at": "2026-12-22T03:38:10Z",
       "merged_prs": 2
     }
   ]
